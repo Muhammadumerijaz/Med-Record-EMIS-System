@@ -1,0 +1,8 @@
+{
+  "firestore": [
+    {
+      "database": "ai-studio-android-medrecor-77f06d4c-5f44-42f9-bcaa-6aa626007498",
+      "rules": "firestore.rules"
+    }
+  ]
+}

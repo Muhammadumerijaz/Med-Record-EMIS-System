@@ -1,0 +1,6 @@
+{
+  "name": "MedRecord",
+  "description": "Electronic Medical Information System (EMIS) for managing patient records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

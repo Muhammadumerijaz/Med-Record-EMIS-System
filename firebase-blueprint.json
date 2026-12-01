@@ -1,0 +1,213 @@
+{
+  "entities": {
+    "users": {
+      "path": "users/{userId}",
+      "fields": {
+        "userId": "string",
+        "email": "string",
+        "displayName": "string",
+        "role": "string",
+        "department": "string",
+        "phone": "string",
+        "licenseNumber": "string",
+        "isActive": "boolean",
+        "createdAt": "timestamp"
+      }
+    },
+    "patients": {
+      "path": "patients/{patientId}",
+      "fields": {
+        "id": "string",
+        "firstName": "string",
+        "lastName": "string",
+        "dateOfBirth": "string",
+        "gender": "string",
+        "phone": "string",
+        "email": "string",
+        "address": "string",
+        "bloodGroup": "string",
+        "department": "string",
+        "admissionStatus": "string",
+        "registeredBy": "string",
+        "registeredByUid": "string",
+        "emergencyContactName": "string",
+        "emergencyContactPhone": "string",
+        "medicalHistory": "string",
+        "currentMedications": "string",
+        "assignedDoctor": "string",
+        "wardBedNumber": "string",
+        "createdAt": "timestamp",
+        "updatedAt": "timestamp"
+      }
+    },
+    "vitals": {
+      "path": "vitals/{vitalId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "systolicBp": "number",
+        "diastolicBp": "number",
+        "heartRate": "number",
+        "temperature": "number",
+        "oxygenSaturation": "number",
+        "respiratoryRate": "number",
+        "weightKg": "number",
+        "heightCm": "number",
+        "bmi": "number",
+        "notes": "string",
+        "recordedByDoctor": "string",
+        "doctorUid": "string",
+        "recordedAt": "timestamp"
+      }
+    },
+    "observations": {
+      "path": "observations/{observationId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "chiefComplaint": "string",
+        "clinicalNotes": "string",
+        "diagnosis": "string",
+        "assessmentPlan": "string",
+        "prescriptionDetails": "string",
+        "followUpDate": "string",
+        "doctorName": "string",
+        "doctorUid": "string",
+        "recordedAt": "timestamp"
+      }
+    },
+    "prescriptions": {
+      "path": "prescriptions/{prescriptionId}",
+      "fields": {
+        "id": "string",
+        "rxNumber": "string",
+        "patientId": "string",
+        "patientName": "string",
+        "patientAge": "string",
+        "patientGender": "string",
+        "doctorName": "string",
+        "doctorLicense": "string",
+        "doctorSpecialty": "string",
+        "diagnosis": "string",
+        "symptoms": "string",
+        "advice": "string",
+        "followUpDate": "string",
+        "qrVerificationToken": "string",
+        "doctorUid": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "lab_results": {
+      "path": "lab_results/{labId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "patientName": "string",
+        "testCategory": "string",
+        "testName": "string",
+        "resultValue": "number",
+        "unit": "string",
+        "referenceRangeMin": "number",
+        "referenceRangeMax": "number",
+        "statusFlag": "string",
+        "notes": "string",
+        "labTechnicianDoctor": "string",
+        "recordedAt": "timestamp"
+      }
+    },
+    "medical_history_records": {
+      "path": "medical_history_records/{recordId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "familyMedicalHistory": "string",
+        "bloodTransfusionHistory": "string",
+        "lifestyleNotes": "string",
+        "lastUpdatedByDoctor": "string",
+        "updatedAt": "timestamp"
+      }
+    },
+    "notices": {
+      "path": "notices/{noticeId}",
+      "fields": {
+        "id": "string",
+        "title": "string",
+        "message": "string",
+        "category": "string",
+        "postedBy": "string",
+        "postedByUid": "string",
+        "isImportant": "boolean",
+        "postedAt": "timestamp"
+      }
+    },
+    "appointments": {
+      "path": "appointments/{appointmentId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "patientName": "string",
+        "doctorName": "string",
+        "doctorUid": "string",
+        "department": "string",
+        "appointmentDate": "string",
+        "appointmentTime": "string",
+        "timeSlot": "string",
+        "status": "string",
+        "tokenNumber": "string",
+        "notes": "string",
+        "cancelReason": "string",
+        "createdByUid": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "invoices": {
+      "path": "invoices/{invoiceId}",
+      "fields": {
+        "id": "string",
+        "patientId": "string",
+        "patientName": "string",
+        "consultationFee": "number",
+        "labCharges": "number",
+        "pharmacyCharges": "number",
+        "discount": "number",
+        "totalAmount": "number",
+        "paymentStatus": "string",
+        "paymentMethod": "string",
+        "issuedBy": "string",
+        "issuedAt": "timestamp"
+      }
+    },
+    "pharmacy_inventory": {
+      "path": "pharmacy_inventory/{itemId}",
+      "fields": {
+        "id": "string",
+        "medicationName": "string",
+        "genericName": "string",
+        "category": "string",
+        "dosageForm": "string",
+        "stockQuantity": "number",
+        "unit": "string",
+        "batchNumber": "string",
+        "expiryDate": "string",
+        "reorderThreshold": "number",
+        "unitPrice": "number",
+        "locationRack": "string",
+        "manufacturer": "string",
+        "updatedAt": "timestamp"
+      }
+    },
+    "pharmacy_dispense_logs": {
+      "path": "pharmacy_dispense_logs/{logId}",
+      "fields": {
+        "id": "string",
+        "prescriptionId": "string",
+        "patientId": "string",
+        "patientName": "string",
+        "medicationName": "string",
+        "quantityDispensed": "number",
+        "dispensedBy": "string",
+        "dispensedAt": "timestamp"
+      }
+    }
+  }
+}
