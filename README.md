@@ -24,6 +24,34 @@ The project description presents dedicated access sections for administrators, r
 
 Designed for hospitals, clinics, medical centres, healthcare administrators, doctors, reception teams, and medical professionals.
 
+<img width="180" height="400" alt="Screenshot_20261127_142818_MedRecord" src="https://github.com/user-attachments/assets/0407711f-613d-450f-a9c4-b28f0a6b202e" />
+<img width="180" height="400" alt="Screenshot_20261127_143145_MedRecord" src="https://github.com/user-attachments/assets/0793e8dc-2db7-4cdc-a426-bbdd8bd9103d" />
+<img width="180" height="400" alt="Screenshot_20261127_150808_MedRecord" src="https://github.com/user-attachments/assets/70408ce4-dbc6-4853-9b32-ada4d23ad017" />
+<img width="180" height="400" alt="Screenshot_20261127_143201_MedRecord" src="https://github.com/user-attachments/assets/e40c092c-dcc6-427b-a743-06e68f2e66b7" />
+<img width="180" height="400" alt="Screenshot_20261127_150825_MedRecord" src="https://github.com/user-attachments/assets/83f7daf1-5a38-461b-971f-90a18161c710" />
+<img width="180" height="400" alt="Screenshot_20261127_151831_MedRecord" src="https://github.com/user-attachments/assets/b9a13ae4-bcae-4989-bf89-c2e021600e6f" />
+<img width="180" height="400" alt="Screenshot_20261127_151846_MedRecord" src="https://github.com/user-attachments/assets/ad492d35-c3d4-4052-87a0-3ba70195cc3f" />
+<img width="180" height="400" alt="Screenshot_20261127_151855_MedRecord" src="https://github.com/user-attachments/assets/81342f93-b080-4c5e-8be8-472e8cc268fd" />
+<img width="180" height="400" alt="Screenshot_20261127_151933_MedRecord" src="https://github.com/user-attachments/assets/5f991487-3899-4800-ab22-0331d089fa80" />
+<img width="180" height="400" alt="Screenshot_20261127_151956_MedRecord" src="https://github.com/user-attachments/assets/9f36985b-d896-4d55-8fff-d2199ba27a13" />
+<img width="180" height="400" alt="Screenshot_20261127_152724_MedRecord" src="https://github.com/user-attachments/assets/7d698d11-ed16-4048-b4be-7ebf2c069d34" />
+<img width="180" height="400" alt="Screenshot_20261127_152801_MedRecord" src="https://github.com/user-attachments/assets/64234b7e-c416-4fb2-b883-28a83b3e74fa" />
+<img width="180" height="400" alt="Screenshot_20261127_152820_MedRecord" src="https://github.com/user-attachments/assets/d9b3abbe-683c-4210-9527-0672aac4e34e" />
+
+
+
+
+<img width="180" height="400" alt="Screenshot_20261127_143251_MedRecord" src="https://github.com/user-attachments/assets/929d5c5e-50b7-4bb2-991a-e4ff5089468f" />
+<img width="180" height="400" alt="Screenshot_20261127_143257_MedRecord" src="https://github.com/user-attachments/assets/b0049e6a-770f-4e24-8f3f-77a3b2e2222b" />
+<img width="180" height="400" alt="Screenshot_20261127_143311_MedRecord" src="https://github.com/user-attachments/assets/2e82556e-9932-4d33-a0c7-3995fd54f9f2" />
+<img width="140" height="400" alt="Screenshot_20261127_150718_MedRecord" src="https://github.com/user-attachments/assets/bafc998a-e91f-453f-b94f-5c1428826779" />
+<img width="140" height="400" alt="Screenshot_20261127_150727_MedRecord" src="https://github.com/user-attachments/assets/755d4783-fb64-4eb5-a14c-b9c4ff4e3509" />
+<img width="140" height="400" alt="Screenshot_20261127_150734_MedRecord" src="https://github.com/user-attachments/assets/87ea398b-b24d-4e1b-899c-6c125c055a1b" />
+<img width="150" height="400" alt="Screenshot_20261127_150805_MedRecord" src="https://github.com/user-attachments/assets/e9f8f252-075b-495f-8cac-c9fe07f1c537" />
+<img width="150" height="400" alt="Screenshot_20261127_152925_MedRecord" src="https://github.com/user-attachments/assets/80e982a3-7b77-41b2-88b9-ed9f02fd8121" />
+
+
+
 ## ✨ Key Features & Modules
 
 ### 1. Admin & Reception Portal
